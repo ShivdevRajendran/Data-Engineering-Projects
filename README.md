@@ -14,7 +14,7 @@ Clash Royale Data Engineering Project
     - Pandas
     - SQLAlchemy and psycopg2
     - PostgreSQL
-    - Prefect (for scheduling and monitoring)
+    - Prefect (for scheduling & monitoring)
 
 ## Folder Structure
     Data-Engineering-Projects/
